@@ -1,0 +1,8 @@
+# demo/alice.txt —— Alice 客户端的自动演示脚本（每行一拍，约 0.9 秒）
+wait
+say 大家好，我是 Alice，实验四的多线程聊天室已经跑起来了
+wait
+say 服务器给每个连接都分配了线程池里的工作线程
+wait
+private Bob 这条是私聊，只有你和我能看到
+wait

@@ -1,0 +1,8 @@
+# demo/carol.txt —— Carol 客户端的自动演示脚本
+wait
+wait
+wait
+say 我也进来了，现在有三个人在线
+wait
+say 用户列表在我加入后自动刷新了
+wait

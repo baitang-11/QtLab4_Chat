@@ -1,0 +1,7 @@
+# demo/bob.txt —— Bob 客户端的自动演示脚本
+wait
+wait
+say 收到，我这边界面很流畅，界面没有卡顿
+wait
+say 线程池上限 16，同时在线完全够用
+wait
