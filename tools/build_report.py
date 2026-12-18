@@ -347,10 +347,12 @@ w.image("16-client-reconnected.png", 14.4,
 
 # ================================================================ Github 日志
 w = Writer(cell, gh._p)
-w.text("按实验步骤分 8 次提交，每次提交只做一件事：骨架 → 界面 → 服务器通讯 → 客户端通讯 → 自动化测试 → "
+w.text("按实验步骤分 9 次提交，每次提交只做一件事：骨架 → 界面 → 服务器通讯 → 客户端通讯 → 自动化测试 → "
        "演示脚本与截图 → 说明文档 → 收尾。调试过程中的两处崩溃修复也随对应模块一起提交。")
+w.text("代码已推送到 GitHub 仓库 git@github.com:baitang-11/QtLab4_Chat.git（分支 main），"
+       "网页地址 https://github.com/baitang-11/QtLab4_Chat 。")
 w.image("19-git-log.png", 16.4,
-        "图 8-1 git log --graph --decorate --shortstat 的提交记录（仓库路径与作者信息可见）")
+        "图 8-1 git log 的提交记录与 git remote -v 的远程仓库地址（状态 main...origin/main 表示已同步）")
 
 # ================================================================ 测试结果
 w = Writer(cell, test_anchor._p)
